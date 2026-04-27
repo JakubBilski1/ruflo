@@ -44,22 +44,10 @@
     "node": ">=20.0.0"
   },
   "mcpServers": {
-    "claude-flow": {
-      "command": "npx",
-      "args": ["claude-flow@alpha", "mcp", "start"],
-      "description": "Core Claude Flow MCP server for swarm coordination, agent management, and task orchestration (40+ tools)",
-      "optional": false
-    },
     "ruv-swarm": {
       "command": "npx",
       "args": ["ruv-swarm", "mcp", "start"],
       "description": "Enhanced swarm coordination with WASM acceleration (2.8-4.4x speed improvement)",
-      "optional": true
-    },
-    "flow-nexus": {
-      "command": "npx",
-      "args": ["flow-nexus@latest", "mcp", "start"],
-      "description": "Cloud-based orchestration platform with 70+ tools (requires authentication)",
       "optional": true
     }
   }
